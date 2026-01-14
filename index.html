@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resto Nusantara</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #fafafa;
+            color: #1f2937;
+        }
+
+        /* ===== NAVBAR ===== */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            z-index: 1000;
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+            padding: 18px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav h2 {
+            color: #dc2626;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+        }
+
+        .nav a:hover {
+            color: #dc2626;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+                url('https://www.marketeers.com/_next/image/?url=https%3A%2F%2Froom.marketeers.com%2Fwp-content%2Fuploads%2F2023%2F07%2FMG_3908-scaled.jpg&w=1920&q=75') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding: 120px 24px 60px;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            max-width: 520px;
+            margin-bottom: 28px;
+            opacity: .9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .btn.primary {
+            background: #dc2626;
+            color: white;
+        }
+
+        .btn.primary:hover {
+            background: #b91c1c;
+        }
+
+        /* ===== ABOUT ===== */
+        section {
+            padding: 80px 24px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .container h2 {
+            font-size: 34px;
+            margin-bottom: 16px;
+        }
+
+        .container p {
+            max-width: 720px;
+            margin: auto;
+            color: #6b7280;
+        }
+
+        /* ===== MENU ===== */
+        .menu {
+            margin-top: 48px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            transition: transform .3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-card div {
+            padding: 20px;
+        }
+
+        .menu-card h3 {
+            margin-bottom: 8px;
+            color: #dc2626;
+        }
+
+        .menu-card span {
+            font-weight: 600;
+            color: #111827;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+        }
+
+        .contact-box p {
+            margin-bottom: 20px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 24px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="nav">
+        <h2>Resto Nusantara</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Cita Rasa Asli Nusantara</h1>
+        <p>
+            Nikmati hidangan tradisional Indonesia dengan bahan terbaik
+            dan rasa autentik yang menggugah selera.
+        </p>
+        <a href="#menu" class="btn primary">Lihat Menu</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <h2>Tentang Kami</h2>
+        <p>
+            Resto Nusantara menyajikan berbagai masakan khas Indonesia
+            dengan resep turun-temurun dan pelayanan terbaik.
+        </p>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <div class="container">
+        <h2>Menu Favorit</h2>
+
+        <div class="menu">
+            <div class="menu-card">
+                <img src="https://akcdn.detik.net.id/visual/2021/12/02/nasi-goreng_43.jpeg?w=720&q=90" alt="">
+                <div>
+                    <h3>Nasi Goreng Spesial</h3>
+                    <span>Rp 25.000</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://www.dapurkobe.co.id/wp-content/uploads/sate-ayam-lecker.jpg" alt="">
+                <div>
+                    <h3>Sate Ayam</h3>
+                    <span>Rp 30.000</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://media.istockphoto.com/id/2161659672/id/foto/babi-rendang.jpg?s=612x612&w=0&k=20&c=fLVyW2NA9cZKnMzK62eFULY-JXVn1jcfOtGKg9yGLs4=" alt="">
+                <div>
+                    <h3>Rendang</h3>
+                    <span>Rp 45.000</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Kontak</h2>
+        <div class="contact-box">
+            <p>Alamat : Jl. Kuliner No. 10, Jakarta</p>
+            <p>WhatsApp : 0812-3456-7890</p>
+            <a href="https://wa.me/6281234567890" class="btn primary">Reservasi WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Resto Nusantara. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
